@@ -1,0 +1,28 @@
+name: bosh-openstack-cpi
+version: 56.1.3
+commit_hash: f89573d0
+uncommitted_changes: false
+jobs:
+- name: openstack_cpi_golang
+  version: 299faada2515cab20f9ab0104e81faa26ec672c8cf19628e31a368f0791fb50e
+  fingerprint: 299faada2515cab20f9ab0104e81faa26ec672c8cf19628e31a368f0791fb50e
+  sha1: sha256:e9cb6a74e493ba10dc6244c25307ad4eca5d1c94a903e82ae7e63b52426911ab
+  packages:
+  - openstack_cpi_golang
+packages:
+- name: golang-1-linux
+  version: a4b9691a812fb7d4d176d4e4f8c781a9eb2184b10c63cb78d6ad113ade19d2dc
+  fingerprint: a4b9691a812fb7d4d176d4e4f8c781a9eb2184b10c63cb78d6ad113ade19d2dc
+  sha1: sha256:ea489c35e1657d92b45f3f2419e192afab05b7ee0fbbef9a02bd569350fa9f82
+  dependencies: []
+- name: openstack_cpi_golang
+  version: 91bb5b95de82a6e0cc291855222632f893d9d0ee4b1da8cf89fca02077037b91
+  fingerprint: 91bb5b95de82a6e0cc291855222632f893d9d0ee4b1da8cf89fca02077037b91
+  sha1: sha256:7841a0d42bf67caff120a0f18f3cd3779038eef0255d57fd9062683ecdb7eb42
+  dependencies:
+  - golang-1-linux
+license:
+  version: ea2e8a54b7403eff37a24eb20dbd07a0cb44beb96f52886db6a348ec87f5ccec
+  fingerprint: ea2e8a54b7403eff37a24eb20dbd07a0cb44beb96f52886db6a348ec87f5ccec
+  sha1: sha256:5ea6d3e2ca51bde6aa41e4e19896ebc1eaea259cdb868e2ab3383347d60d426d
+no_compression: false

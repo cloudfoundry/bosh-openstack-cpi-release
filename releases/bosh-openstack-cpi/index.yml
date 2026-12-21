@@ -121,6 +121,8 @@ builds:
     version: "1"
   e15accf8-dd6b-4393-4aa1-9085635c6098:
     version: 55.0.2
+  e2388a82-dc06-4939-550d-5670c81ebd45:
+    version: 56.1.3
   f16d602b-ed06-4f17-4591-9399dc4f163f:
     version: "51"
   f3043406-d992-438b-86f3-4a1530aaf196:
