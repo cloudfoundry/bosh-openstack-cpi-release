@@ -1,12 +1,12 @@
 # github.com/Masterminds/semver/v3 v3.5.0
 ## explicit; go 1.21
 github.com/Masterminds/semver/v3
-# github.com/cloudfoundry/bosh-cpi-go v0.0.0-20261208175316-49d7f309bbc3
+# github.com/cloudfoundry/bosh-cpi-go v0.0.0-20261221183653-d21c7ba0f203
 ## explicit; go 1.26.12
 github.com/cloudfoundry/bosh-cpi-go/apiv1
 github.com/cloudfoundry/bosh-cpi-go/rpc
-# github.com/cloudfoundry/bosh-utils v0.0.681
-## explicit; go 1.26.11
+# github.com/cloudfoundry/bosh-utils v0.0.683
+## explicit; go 1.26.12
 github.com/cloudfoundry/bosh-utils/errors
 github.com/cloudfoundry/bosh-utils/logger
 # github.com/go-logr/logr v1.4.4

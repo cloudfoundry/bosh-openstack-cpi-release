@@ -1,9 +1,9 @@
 github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=
 github.com/Masterminds/semver/v3 v3.5.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
-github.com/cloudfoundry/bosh-cpi-go v0.0.0-20261208175316-49d7f309bbc3 h1:K4PGE9E2Lw4ZPwMs3RObJg7ISbeZ7F6buj9YCCSsihY=
-github.com/cloudfoundry/bosh-cpi-go v0.0.0-20261208175316-49d7f309bbc3/go.mod h1:dAAnLNyE6HzuoOVtl/DSQPYu++4c7SFtYoGwX4YK4V8=
-github.com/cloudfoundry/bosh-utils v0.0.681 h1:Rldw0AxQOB4ayS9qc+siLAA1LF/XJLEPv7xTLPYtldk=
-github.com/cloudfoundry/bosh-utils v0.0.681/go.mod h1:SWw+oHbMu6LjyQIEwIfTq1U9aHjROOK6fSYkjyOIdN4=
+github.com/cloudfoundry/bosh-cpi-go v0.0.0-20261221183653-d21c7ba0f203 h1:9cksNNkZ158rCas/OFs20bW0iyn1mk0ocAx9U3OjeN0=
+github.com/cloudfoundry/bosh-cpi-go v0.0.0-20261221183653-d21c7ba0f203/go.mod h1:7LEcdPS6ccf3uq5+d502Raf3BTqjEqqWNXJDMLG8bto=
+github.com/cloudfoundry/bosh-utils v0.0.683 h1:s1bz7Eaiquze5XCmFK7QQKcT4/H0fyIMPveLOaiQUdA=
+github.com/cloudfoundry/bosh-utils v0.0.683/go.mod h1:eUx5zXbFJ+KJwvDtdNeoSocgLQYbescsVEquFoT+Q6o=
 github.com/gkampitakis/ciinfo v0.3.5 h1:DBDxDsyaU4NPX5cP9xb0GtrexgeVHprzN3GnJnESv4g=
 github.com/gkampitakis/ciinfo v0.3.5/go.mod h1:1NIwaOcFChN4fa/B0hEBdAb6npDlFL8Bwx4dfRLRqAo=
 github.com/gkampitakis/go-snaps v0.5.26 h1:VfkeOaXuasUbZlG9iS+e5yzFeVpmtLmAJnaDYTPq0wI=
