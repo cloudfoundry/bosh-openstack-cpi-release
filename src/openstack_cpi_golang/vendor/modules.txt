@@ -1,7 +1,7 @@
 # github.com/Masterminds/semver/v3 v3.5.0
 ## explicit; go 1.21
 github.com/Masterminds/semver/v3
-# github.com/cloudfoundry/bosh-cpi-go v0.0.0-20261221183653-d21c7ba0f203
+# github.com/cloudfoundry/bosh-cpi-go v0.0.0-20261231182756-812d59592cda
 ## explicit; go 1.26.12
 github.com/cloudfoundry/bosh-cpi-go/apiv1
 github.com/cloudfoundry/bosh-cpi-go/rpc

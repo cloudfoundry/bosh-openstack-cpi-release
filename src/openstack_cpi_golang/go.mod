@@ -3,7 +3,7 @@ module github.com/cloudfoundry/bosh-openstack-cpi-release/src/openstack_cpi_gola
 go 1.26.12
 
 require (
-	github.com/cloudfoundry/bosh-cpi-go v0.0.0-20261221183653-d21c7ba0f203
+	github.com/cloudfoundry/bosh-cpi-go v0.0.0-20261231182756-812d59592cda
 	github.com/cloudfoundry/bosh-utils v0.0.683
 	github.com/google/uuid v1.6.0
 	github.com/gophercloud/gophercloud v1.14.1
